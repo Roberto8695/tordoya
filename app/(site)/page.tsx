@@ -2,7 +2,7 @@ import React from 'react';
 import { cmsContent } from '@/lib/config';
 import Hero from '@/components/Hero';
 import FeaturesSection from '@/components/FeaturesSection';
-import CourseList from '@/components/CourseList';
+import ServicesSection from '@/components/ServicesSection';
 import BenefitsSection from '@/components/BenefitsSection';
 import PricingSection from '@/components/PricingSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
@@ -13,10 +13,8 @@ export default function Home() {
       {/* Hero Section */}
       <Hero hero={cmsContent.hero} />
 
-      {/* Featured Courses Section */}
-      <CourseList
-        courses={cmsContent.courses.filter(course => course.isFeatured)}
-      />
+      {/* Services Section */}
+      <ServicesSection servicesSection={cmsContent.servicesSection} />
 
       {/* Features Section */}
       <FeaturesSection featureSection={cmsContent.courseFeatures} />

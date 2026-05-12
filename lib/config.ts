@@ -4,13 +4,13 @@ export const cmsContent: CMSContent = {
   siteInfo: {
     name: 'Tordoya',
     description:
-      'Formación especializada en ecografía médica. Cursos online y presenciales para profesionales de la salud.',
+      'Servicios especializados en ecografía médica y diagnóstico por ultrasonido.',
     keywords: [
       'ecografía',
-      'cursos médicos',
+      'servicios médicos',
       'ultrasonido',
       'diagnóstico por imágenes',
-      'formación médica',
+      'diagnóstico por ultrasonido',
       'ecografía abdominal',
       'ecografía obstétrica',
       'ecocardiografía',
@@ -23,8 +23,8 @@ export const cmsContent: CMSContent = {
     subtitle:
       'Formación especializada en ecografía médica. Domina las técnicas más avanzadas con instructores certificados y metodología práctica.',
     ctaButton: {
-      text: 'Explorar Cursos',
-      link: '/cursos',
+      text: 'Ver Servicios',
+      link: '/#servicios',
     },
     backgroundImage: '/images/hero-bg.jpg',
   },
@@ -140,8 +140,114 @@ export const cmsContent: CMSContent = {
     },
   ],
 
+  servicesSection: {
+    title: 'Especialidades y Servicios',
+    subtitle:
+      'Contamos con 9 especialidades de diagnóstico por ultrasonido, cada una con servicios específicos para una atención precisa.',
+    specialties: [
+      {
+        id: 'abdominal',
+        name: 'Abdominal',
+        services: [
+          'Ecografía abdominal completa',
+          'Ecografía hepática y vías biliares',
+          'Ecografía de vesícula y vías biliares',
+          'Ecografía de páncreas',
+          'Ecografía de bazo',
+          'Ecografía abdominopélvica',
+        ],
+      },
+      {
+        id: 'ginecologica',
+        name: 'Ginecológica',
+        services: [
+          'Ecografía pélvica o ginecológica',
+          'Ecografía transvaginal',
+          'Monitoreo o seguimiento folicular',
+        ],
+      },
+      {
+        id: 'obstetrica',
+        name: 'Obstétrica',
+        services: [
+          'Obstétrico biometría fetal (tradicional)',
+          'Obstétrica cromosómica o estructural (I trimestre)',
+          'Obstétrica estructural (2do y 3er trimestre)',
+          'Obstétrico gemelar',
+          'Obstétrica 3D y 4D',
+          'Perfil biofísico fetal',
+          'Doppler obstétrico',
+        ],
+      },
+      {
+        id: 'urologica',
+        name: 'Urológica',
+        services: [
+          'Ecografía renal bilateral',
+          'Ecografía vesical y vías urinarias transabdominal',
+          'Ecografía prostática suprapúbica',
+          'Ecografía prostática transrectal',
+          'Ecografía testicular',
+        ],
+      },
+      {
+        id: 'partes-blandas',
+        name: 'Partes Blandas',
+        services: [
+          'Ecografía de tiroides',
+          'Ecografía mamaria',
+          'Ecografía de partes blandas localizada',
+          'Ecografía de pared abdominal e inguinal (hernias de pared)',
+          'Ecografía ganglionar',
+        ],
+      },
+      {
+        id: 'doppler',
+        name: 'Doppler',
+        services: [
+          'Doppler carotídeo y/o vertebrales',
+          'Doppler arterial miembros inferiores',
+          'Doppler venoso miembros inferiores',
+          'Doppler arterial miembros superiores',
+          'Doppler venoso miembros superiores',
+          'Doppler testicular',
+          'Doppler hepatoportal',
+          'Doppler tiroideo',
+          'Doppler pélvico ginecológico',
+          'Doppler renal',
+        ],
+      },
+      {
+        id: 'musculoesqueletica',
+        name: 'Musculoesquelética',
+        services: [
+          'Ecografía MSK hombro',
+          'Ecografía MSK rodilla',
+          'Ecografía MSK codo',
+          'Ecografía MSK tobillo',
+          'Ecografía MSK muñeca',
+        ],
+      },
+      {
+        id: 'emergencias',
+        name: 'Emergencias',
+        services: [
+          'Abdomen agudo (apendicitis, colecistitis, pancreatitis aguda, peritonitis, etc.)',
+        ],
+      },
+      {
+        id: 'otros',
+        name: 'Otros',
+        services: [
+          'Colposcopia',
+          'Citología cérvico-vaginal (Papanicolaou, PAP)',
+        ],
+      },
+    ],
+  },
+
   courseFeatures: {
-    title: '¿Por Qué Elegir Nuestros Cursos?',
+    title: '¿Por Qué Elegir Nuestros Servicios?',
     subtitle:
       'Formación de excelencia con metodología práctica y resultados comprobados',
     features: [

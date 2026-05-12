@@ -14,6 +14,18 @@ export interface Course {
   isFeatured?: boolean;
 }
 
+export interface ServiceSpecialty {
+  id: string;
+  name: string;
+  services: string[];
+}
+
+export interface ServicesSection {
+  title: string;
+  subtitle: string;
+  specialties: ServiceSpecialty[];
+}
+
 export interface Feature {
   id: string;
   title: string;
@@ -98,6 +110,7 @@ export interface CMSContent {
   siteInfo: SiteInfo;
   hero: Hero;
   courses: Course[];
+  servicesSection: ServicesSection;
   courseFeatures: FeatureSection;
   benefits: BenefitSection;
   testimonials: TestimonialSection;

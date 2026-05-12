@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 
 const Header = () => {
@@ -15,37 +16,40 @@ const Header = () => {
   };
 
   return (
-    <header className="bg-sky-500 sticky top-0 z-50 shadow-lg">
+    <header className="bg-white sticky top-0 z-50 shadow-lg border-b border-[#155BB3]/15">
       <nav className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center">
-            <Link href="/" className="text-white font-bold text-xl md:text-2xl">
-              <span className="text-blue-900">Tor</span>
-              <span className="text-white">doya</span>
+            <Link href="/" className="inline-flex items-center" aria-label="Tordoya">
+              <Image
+                src="/images/logo_tordoya.webp"
+                alt="Tordoya diagnóstico por ultrasonido"
+                width={220}
+                height={74}
+                priority
+                className="h-18 md:h-18 w-auto"
+              />
             </Link>
-            <span className="ml-3 text-white text-xs md:text-sm opacity-90">
-              Cursos de Ecografía
-            </span>
           </div>
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            <Link href="/" className="text-white hover:text-blue-100 transition-colors font-medium">
+            <Link href="/" className="text-[#01155A] hover:text-[#155BB3] transition-colors font-medium">
               Inicio
             </Link>
-            <Link href="/cursos" className="text-white hover:text-blue-100 transition-colors font-medium">
-              Cursos
+            <Link href="/#servicios" className="text-[#01155A] hover:text-[#155BB3] transition-colors font-medium">
+              Servicios
             </Link>
-            <Link href="/nosotros" className="text-white hover:text-blue-100 transition-colors font-medium">
+            <Link href="/nosotros" className="text-[#01155A] hover:text-[#155BB3] transition-colors font-medium">
               Nosotros
             </Link>
-            <Link href="/contacto" className="text-white hover:text-blue-100 transition-colors font-medium">
-              Contacto
+            <Link href="/contacto" className="text-[#01155A] hover:text-[#155BB3] transition-colors font-medium">
+              Contáctanos
             </Link>
             <Link
               href="/inscripcion"
-              className="bg-white text-sky-600 px-4 py-2 rounded-full font-semibold hover:bg-blue-50 transition-colors shadow-md"
+              className="bg-[#155BB3] text-white px-4 py-2 rounded-full font-semibold hover:bg-[#01155A] transition-colors shadow-md"
             >
               Inscribirse
             </Link>
@@ -55,7 +59,7 @@ const Header = () => {
           <div className="md:hidden">
             <button
               onClick={toggleMobileMenu}
-              className="relative w-10 h-10 flex items-center justify-center text-white hover:text-blue-100 transition-colors"
+              className="relative w-10 h-10 flex items-center justify-center text-[#01155A] hover:text-[#155BB3] transition-colors"
               aria-label="Toggle mobile menu"
               aria-expanded={isMobileMenuOpen}
             >
@@ -92,11 +96,11 @@ const Header = () => {
           aria-hidden={!isMobileMenuOpen}
         >
           <div className="min-h-0 overflow-hidden">
-            <div className="border-t border-sky-400/60 pt-4">
+            <div className="border-t border-[#155BB3]/20 pt-4">
               <div className="flex flex-col space-y-1">
                 {[
                   { href: '/', label: 'Inicio' },
-                  { href: '/cursos', label: 'Cursos' },
+                  { href: '/#servicios', label: 'Servicios' },
                   { href: '/nosotros', label: 'Nosotros' },
                   { href: '/contacto', label: 'Contacto' },
                 ].map((item, i) => (
@@ -107,7 +111,7 @@ const Header = () => {
                     style={{
                       transitionDelay: isMobileMenuOpen ? `${120 + i * 70}ms` : '0ms',
                     }}
-                    className={`text-white hover:text-blue-100 hover:bg-white/10 rounded-lg transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] font-medium text-lg px-3 py-3 ${
+                    className={`text-[#01155A] hover:text-[#155BB3] hover:bg-[#155BB3]/10 rounded-lg transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] font-medium text-lg px-3 py-3 ${
                       isMobileMenuOpen
                         ? 'opacity-100 translate-x-0'
                         : 'opacity-0 -translate-x-3'
@@ -122,7 +126,7 @@ const Header = () => {
                   style={{
                     transitionDelay: isMobileMenuOpen ? '440ms' : '0ms',
                   }}
-                  className={`mt-3 bg-white text-sky-600 px-6 py-3 rounded-full font-semibold hover:bg-blue-50 shadow-md text-center transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                  className={`mt-3 bg-[#155BB3] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#01155A] shadow-md text-center transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
                     isMobileMenuOpen
                       ? 'opacity-100 translate-y-0 scale-100'
                       : 'opacity-0 translate-y-2 scale-95'

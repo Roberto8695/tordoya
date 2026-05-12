@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist_Mono, Manrope } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
 });
 
 const geistMono = Geist_Mono({
@@ -13,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tordoya - Cursos de Ecografía",
-  description: "Formación especializada en ecografía médica. Cursos online y presenciales para profesionales de la salud.",
-  keywords: ["ecografía", "cursos médicos", "formación", "ultrasonido", "diagnóstico"],
+  title: "Tordoya - Servicios de Ecografía",
+  description: "Servicios especializados en ecografía médica y diagnóstico por ultrasonido para profesionales y pacientes.",
+  keywords: ["ecografía", "servicios médicos", "ultrasonido", "diagnóstico", "especialidades"],
   other: {
     google: "notranslate",
   },
@@ -30,7 +31,7 @@ export default function RootLayout({
     <html
       lang="es"
       translate="no"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${manrope.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

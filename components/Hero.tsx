@@ -82,7 +82,7 @@ const Hero = ({ hero }: HeroProps) => {
                 <span className="w-9 h-9 rounded-full bg-white/10 group-hover:bg-sky-400 group-hover:text-slate-950 flex items-center justify-center transition-colors">
                   <PlayIcon className="w-3.5 h-3.5 ml-0.5" aria-hidden="true" />
                 </span>
-                Ver demo del curso
+                Ver demo del servicio
               </Link>
             </div>
 

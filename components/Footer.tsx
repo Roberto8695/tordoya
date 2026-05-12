@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import {
   TbBrandFacebook,
@@ -27,19 +28,19 @@ const ArrowIcon = TbArrowUpRight as IconComp;
 const WaveIcon = TbWaveSine as IconComp;
 
 const quickLinks = [
-  { href: '/cursos', label: 'Cursos Disponibles' },
+  { href: '/#servicios', label: 'Servicios Disponibles' },
   { href: '/nosotros', label: 'Acerca de Nosotros' },
   { href: '/instructores', label: 'Instructores' },
   { href: '/blog', label: 'Blog' },
   { href: '/preguntas-frecuentes', label: 'Preguntas Frecuentes' },
 ];
 
-const courseCategories = [
-  { href: '/cursos?categoria=abdominal', label: 'Ecografía Abdominal' },
-  { href: '/cursos?categoria=obstetrica', label: 'Ecografía Obstétrica' },
-  { href: '/cursos?categoria=cardiaca', label: 'Ecocardiografía' },
-  { href: '/cursos?categoria=vascular', label: 'Ecografía Vascular' },
-  { href: '/cursos?categoria=musculoesqueletica', label: 'Musculoesquelética' },
+const serviceSpecialties = [
+  { href: '/#servicios', label: 'Abdominal' },
+  { href: '/#servicios', label: 'Ginecológica' },
+  { href: '/#servicios', label: 'Obstétrica' },
+  { href: '/#servicios', label: 'Doppler' },
+  { href: '/#servicios', label: 'Musculoesquelética' },
 ];
 
 const socials = [
@@ -51,28 +52,28 @@ const socials = [
 
 const Footer = () => {
   return (
-    <footer className="relative bg-slate-950 text-slate-300 mt-auto overflow-hidden">
+    <footer className="relative bg-[#01155A] text-slate-300 mt-auto overflow-hidden">
       {/* Background gradient + grid */}
-      <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-blue-950 to-slate-950" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#01155A] via-[#01206E] to-[#01155A]" />
       <div
         className="pointer-events-none absolute inset-0 opacity-[0.06]"
         style={{
           backgroundImage:
-            'linear-gradient(rgba(125,211,252,0.6) 1px, transparent 1px), linear-gradient(90deg, rgba(125,211,252,0.6) 1px, transparent 1px)',
+            'linear-gradient(rgba(0,183,250,0.45) 1px, transparent 1px), linear-gradient(90deg, rgba(0,183,250,0.45) 1px, transparent 1px)',
           backgroundSize: '48px 48px',
           maskImage: 'radial-gradient(ellipse at top, black 30%, transparent 75%)',
         }}
       />
-      <div className="pointer-events-none absolute -top-40 left-1/3 w-[500px] h-[500px] rounded-full bg-sky-500/10 blur-3xl" />
+      <div className="pointer-events-none absolute -top-40 left-1/3 w-[500px] h-[500px] rounded-full bg-[#00B7FA]/15 blur-3xl" />
 
       <div className="relative">
         {/* Newsletter / CTA top band */}
         <div className="container mx-auto px-5 sm:px-6 pt-14 md:pt-20 pb-10">
-          <div className="relative rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-sky-500/10 via-blue-600/10 to-cyan-400/5 backdrop-blur-sm p-6 sm:p-8 md:p-10">
-            <div className="absolute -right-10 -top-10 w-48 h-48 rounded-full bg-sky-500/20 blur-3xl pointer-events-none" />
+          <div className="relative rounded-3xl overflow-hidden border border-[#00B7FA]/25 bg-gradient-to-br from-[#00B7FA]/12 via-[#155BB3]/15 to-[#01155A]/20 backdrop-blur-sm p-6 sm:p-8 md:p-10">
+            <div className="absolute -right-10 -top-10 w-48 h-48 rounded-full bg-[#00B7FA]/25 blur-3xl pointer-events-none" />
             <div className="relative grid md:grid-cols-2 gap-6 md:gap-10 items-center">
               <div>
-                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-sky-300 mb-3">
+                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#9CE9FF] mb-3">
                   <WaveIcon className="w-4 h-4" aria-hidden="true" />
                   Newsletter médico
                 </span>
@@ -94,16 +95,19 @@ const Footer = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
             {/* About */}
             <div className="lg:col-span-4">
-              <Link href="/" className="inline-flex items-center gap-2 mb-5">
-                <span className="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-400 to-blue-600 flex items-center justify-center shadow-lg shadow-sky-500/30">
-                  <WaveIcon className="w-5 h-5 text-white" aria-hidden="true" />
-                </span>
-                <span className="text-2xl font-extrabold text-white tracking-tight">
-                  Tordoya
+              <Link href="/" className="inline-flex items-center mb-5" aria-label="Tordoya">
+                <span className="inline-flex rounded-xl bg-white px-3 py-2 shadow-lg shadow-[#01155A]/35">
+                  <Image
+                    src="/images/logo_tordoya.webp"
+                    alt="Tordoya diagnóstico por ultrasonido"
+                    width={210}
+                    height={70}
+                    className="h-10 w-auto"
+                  />
                 </span>
               </Link>
               <p className="text-sm text-sky-100/70 leading-relaxed mb-6 max-w-sm">
-                Formación especializada en ecografía médica. Cursos online y presenciales para profesionales de la salud comprometidos con la excelencia clínica.
+                Servicios especializados en ecografía médica para profesionales de la salud y pacientes comprometidos con la excelencia clínica.
               </p>
 
               {/* Socials */}
@@ -146,10 +150,10 @@ const Footer = () => {
             <div className="lg:col-span-3">
               <h4 className="text-sm font-semibold uppercase tracking-wider text-white mb-5 flex items-center gap-2">
                 <span className="w-6 h-px bg-sky-400/60" />
-                Categorías
+                Especialidades
               </h4>
               <ul className="space-y-3">
-                {courseCategories.map((link) => (
+                {serviceSpecialties.map((link) => (
                   <li key={link.href}>
                     <Link
                       href={link.href}
@@ -212,7 +216,7 @@ const Footer = () => {
           <div className="container mx-auto px-5 sm:px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-sky-100/50">
             <p className="flex items-center gap-2 text-center md:text-left">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              © {new Date().getFullYear()} Tordoya · Cursos de Ecografía. Todos los derechos reservados.
+              © {new Date().getFullYear()} Tordoya · Servicios de Ecografía. Todos los derechos reservados.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
               <Link href="/terminos" className="hover:text-white transition-colors inline-flex items-center gap-1">
